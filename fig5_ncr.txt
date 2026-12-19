@@ -1,0 +1,11 @@
+Student ID: 2026-260-2-202 | Md.Shahorial Al Mahin | CSE106 Section 12
+==============================================================
+--- nCr tests ---
+nCr(7, 0)                  expected 1                    got 1                    PASS
+nCr(7, 7)                  expected 1                    got 1                    PASS
+nCr(5, 2)                  expected 10                   got 10                   PASS
+nCr(10, 3)                 expected 120                  got 120                  PASS
+nCr(60, 30)                expected 118264581564861424   got 118264581564861424   PASS
+nCr(4, 6)                  expected 0                    got 0                    PASS
+nCr(-3, 2)                 expected -1                   got -1                   PASS
+nCr(61, 2)                 expected -1                   got -1                   PASS

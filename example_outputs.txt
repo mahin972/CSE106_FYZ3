@@ -1,0 +1,22 @@
+=== ex_gcd ===
+GCD(84, 36) = 12
+GCD(0, 0)   = 0
+=== ex_isprime ===
+29 is prime
+=== ex_npr_ncr ===
+nPr(6, 2) = 30
+nCr(6, 2) = 15
+nCr(61, 2) = -1  (invalid, n is above 60)
+=== ex_creategraph ===
+Edge 0: 2 - 3
+Edge 1: 1 - 2
+Edge 2: 1 - 3
+=== ex_matrix_degree ===
+0 1 0 0 
+1 0 1 0 
+0 1 0 1 
+0 0 1 0 
+Node 0: degree = 1
+Node 1: degree = 2
+Node 2: degree = 2
+Node 3: degree = 1

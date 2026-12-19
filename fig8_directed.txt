@@ -1,0 +1,27 @@
+Student ID: 2026-260-2-202 | Md.Shahorial Al Mahin | CSE106 Section 12
+==============================================================
+--- Test 3: directed, N = 5, E = 6 (two runs) ---
+Run 1, adjacency matrix:
+0 0 0 0 0 
+0 0 0 0 0 
+1 1 0 1 1 
+1 0 0 0 0 
+0 1 0 0 0 
+Node 0: in-degree = 2, out-degree = 0
+Node 1: in-degree = 2, out-degree = 0
+Node 2: in-degree = 0, out-degree = 4
+Node 3: in-degree = 1, out-degree = 1
+Node 4: in-degree = 1, out-degree = 1
+Check: sum in = 6, sum out = 6, E = 6 -> OK
+Run 2, adjacency matrix:
+0 0 1 0 1 
+0 0 0 0 0 
+0 0 0 0 0 
+0 0 1 0 0 
+1 0 1 1 0 
+Node 0: in-degree = 1, out-degree = 2
+Node 1: in-degree = 0, out-degree = 0
+Node 2: in-degree = 3, out-degree = 0
+Node 3: in-degree = 1, out-degree = 1
+Node 4: in-degree = 1, out-degree = 3
+Check: sum in = 6, sum out = 6, E = 6 -> OK

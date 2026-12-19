@@ -1,0 +1,8 @@
+Student ID: 2026-260-2-202 | Md.Shahorial Al Mahin | CSE106 Section 12
+==============================================================
+--- GCD tests ---
+GCD(48, 18)                expected 6                    got 6                    PASS
+GCD(0, 7)                  expected 7                    got 7                    PASS
+GCD(0, 0)                  expected 0                    got 0                    PASS
+GCD(10^18, 10^18-1000)     expected 1000                 got 1000                 PASS
+GCD(10^18-1, 10^18-2)      expected 1                    got 1                    PASS

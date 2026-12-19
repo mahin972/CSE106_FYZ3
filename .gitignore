@@ -1,0 +1,7 @@
+# compiled files
+project
+*.o
+*.exe
+a.out
+extra_checks
+# generated / temporary

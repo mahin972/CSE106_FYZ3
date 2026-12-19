@@ -1,0 +1,10 @@
+Student ID: 2026-260-2-202 | Md.Shahorial Al Mahin | CSE106 Section 12
+==============================================================
+--- isPrime tests ---
+isPrime(0)                 expected false                got false                PASS
+isPrime(1)                 expected false                got false                PASS
+isPrime(-7)                expected false                got false                PASS
+isPrime(97)                expected true                 got true                 PASS
+isPrime(91)                expected false                got false                PASS
+isPrime(999999999989)      expected true                 got true                 PASS
+isPrime(999999999999)      expected false                got false                PASS

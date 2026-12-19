@@ -1,0 +1,27 @@
+Student ID: 2026-260-2-202 | Md.Shahorial Al Mahin | CSE106 Section 12
+==============================================================
+--- Test 2: undirected, N = 5, E = 6 (two runs) ---
+Run 1, adjacency matrix:
+0 0 1 1 0 
+0 0 1 0 1 
+1 1 0 1 1 
+1 0 1 0 0 
+0 1 1 0 0 
+Node 0: degree = 2
+Node 1: degree = 2
+Node 2: degree = 4
+Node 3: degree = 2
+Node 4: degree = 2
+Check: sum of degrees = 12, 2E = 12 -> OK
+Run 2, adjacency matrix:
+0 0 1 0 1 
+0 0 0 1 0 
+1 0 0 1 1 
+0 1 1 0 1 
+1 0 1 1 0 
+Node 0: degree = 2
+Node 1: degree = 1
+Node 2: degree = 3
+Node 3: degree = 3
+Node 4: degree = 3
+Check: sum of degrees = 12, 2E = 12 -> OK
